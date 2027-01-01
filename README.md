@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="images/logo.png" width="104" alt="Kiko logo" />
+<img src="logo.png" width="104" alt="Kiko logo" />
 
 # Kiko
 
@@ -45,20 +45,20 @@ Kiko opens apps, arranges windows, controls volume and music, finds files, sets 
     <td width="50%"><img src="/commands.png" alt="Commands page with examples" /><br /><sub><b>Commands</b> you can pick and edit</sub></td>
   </tr>
   <tr>
-    <td><img src="images/voice.png" alt="Voice page" /><br /><sub><b>Voice</b>: wake word, microphone and replies</sub></td>
-    <td><img src="images/ai-model.png" alt="AI model page" /><br /><sub><b>AI model</b>: bring your own key or server</sub></td>
+    <td><img src="voice.png" alt="Voice page" /><br /><sub><b>Voice</b>: wake word, microphone and replies</sub></td>
+    <td><img src="/ai-model.png" alt="AI model page" /><br /><sub><b>AI model</b>: bring your own key or server</sub></td>
   </tr>
   <tr>
-    <td><img src="images/control.png" alt="Control page" /><br /><sub><b>Control</b>: what Kiko may do on its own</sub></td>
-    <td><img src="images/welcome.png" alt="First launch: add a Gemini key or skip" /><br /><sub><b>First launch</b>: add a Gemini key or skip</sub></td>
+    <td><img src="/control.png" alt="Control page" /><br /><sub><b>Control</b>: what Kiko may do on its own</sub></td>
+    <td><img src="/welcome.png" alt="First launch: add a Gemini key or skip" /><br /><sub><b>First launch</b>: add a Gemini key or skip</sub></td>
   </tr>
 </table>
 
 <div align="center">
 
-<img src="images/bar.png" width="448" alt="Kiko floating bar" />
+<img src="/bar.png" width="448" alt="Kiko floating bar" />
 
-<img src="images/bar-result.png" width="448" alt="Floating bar answering 15 x 12 kitna hai" />
+<img src="/bar-result.png" width="448" alt="Floating bar answering 15 x 12 kitna hai" />
 
 <sub>The floating bar, and an instant answer to <i>"15 x 12 kitna hai"</i></sub>
 
